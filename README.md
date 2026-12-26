@@ -29,8 +29,8 @@ Understand how users of a Netflix-like streaming platform watch, engage and chur
 ## Repository Structure
 ```
 Netflix_EDA-TMP/
+├── Netflix_User_Behavior_EDA-TMP.ipynb
 ├── README.md
-├── Exploratory_Data_Analysis_of_Netflix_Watch_Behaviour.ipynb
 └── netflix_user_behavior_dataset.csv
 ```
 
@@ -40,7 +40,7 @@ Netflix_EDA-TMP/
 **Jupyter:** keep the CSV in the same folder, then run:
 ```
 pip install numpy pandas matplotlib seaborn scipy scikit-learn
-jupyter notebook Exploratory_Data_Analysis_of_Netflix_Watch_Behaviour.ipynb
+jupyter notebook Netflix_User_Behavior_EDA-TMP.ipynb
 ```
 
 ## Limitations
