@@ -28,10 +28,9 @@ Understand how users of a Netflix-like streaming platform watch, engage and chur
 
 ## Repository Structure
 ```
-Exploratory_Data_Analysis_of_Netflix_Watch_Behaviour_TMP/
+Netflix_EDA-TMP/
 ├── README.md
 ├── Exploratory_Data_Analysis_of_Netflix_Watch_Behaviour.ipynb
-├── Exploratory_Data_Analysis_of_Netflix_Watch_Behaviour.pptx  (or .pdf)
 └── netflix_user_behavior_dataset.csv
 ```
 
